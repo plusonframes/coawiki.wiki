@@ -8,4 +8,4 @@ She works very hard to accomplish that.
 
 ## Is it true that Tandem is considered more popular than Avalon in some polls?
 
-Please don't spread misinformation like that.
+Please don't spread misinformation such as this.
